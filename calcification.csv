@@ -1,0 +1,13 @@
+species,genotype,treatment,measure,value
+mcap,1,control,cal,0.276
+mcap,2,control,cal,0.202
+mcap,3,control,cal,0.231
+pacuta,1,control,cal,0.31
+pacuta,2,control,cal,0.168
+pacuta,3,control,cal,0.258
+mcap,1,oa,cal,0.249
+mcap,2,oa,cal,0.157
+mcap,3,oa,cal,0.225
+pacuta,1,oa,cal,0.166
+pacuta,2,oa,cal,0.244
+pacuta,3,oa,cal,0.003
